@@ -17,8 +17,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Die Versionen, mit denen app.hemden.de das Paket nutzt.
-        php: [ '8.4', '8.5' ]
+        # Die Versionen, mit denen app.hemden.de und retour das Paket nutzen,
+        # plus 8.6 als Vorschau auf das nächste Upgrade.
+        php: [ '8.4', '8.5', '8.6' ]
 
     name: PHP ${{ matrix.php }}
 
