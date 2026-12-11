@@ -30,7 +30,6 @@ class Options
             ->setUri($uri)
             ->setLocation(empty($location) ? $uri : $location)
             ->setTrace($trace);
-        return $this;
     }
 
     /**
